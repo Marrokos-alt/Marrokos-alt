@@ -17,6 +17,7 @@
 - 🎮 Desenvolvedor de Jogos em constante aprendizado.
 - 🎨 Gosto de criar sprites, pixel art e assets para meus projetos.
 - 🧠 Sempre explorando novas linguagens, ferramentas e motores gráficos.
+- ❤️ Gosto muito da livia
 
 ---
 
